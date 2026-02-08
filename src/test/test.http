@@ -1,0 +1,28 @@
+GET http://localhost:8080/currency_exchange_war_exploded/currencies
+
+###
+
+GET http://localhost:8080/currency_exchange_war_exploded/currency/RUB
+
+###
+
+POST http://localhost:8080/currency_exchange_war_exploded/currencies
+Content-Type: application/json
+
+{
+  "code": "EUR",
+  "full_name": "Euro",
+  "sign": "€"
+}
+
+###
+
+GET http://localhost:8080/currency_exchange_war_exploded/exchangeRates
+
+###
+
+GET http://localhost:8080/currency_exchange_war_exploded/exchangeRate/USDRUB
+
+###
+
+GET http://localhost:8080/currency_exchange_war_exploded/exchange?from=EUR&to=RUB&amount=1
